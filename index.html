@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JY Game Studio</title>
+
+    <style>
+        body{
+            background: skyblue;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h1{
+            color: darkblue;
+        }
+
+        a{
+            text-decoration: none;
+            margin: 15px;
+            font-size: 20px;
+            color: blue;
+            font-weight: bold;
+        }
+
+        a:hover{
+            color: red;
+        }
+
+        img{
+            width:300px;
+            border-radius:20px;
+            box-shadow:0 0 20px gray;
+        }
+
+        button{
+            background:green;
+            color:white;
+            border:none;
+            padding:15px 30px;
+            font-size:20px;
+            border-radius:10px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:darkgreen;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>🎮 JY Game Studio</h1>
+
+<hr>
+
+<a href="#">🏠 홈</a>
+<a href="#">👤 소개</a>
+<a href="#">🎮 게임</a>
+<a href="#">📞 문의</a>
+
+<hr>
+
+<img src="https://picsum.photos/300" alt="게임 이미지">
+
+<h2>환영합니다!</h2>
+
+<p id="text">안녕하세요! 저는 sn1x입니다.</p>
+
+<p>꿈은 게임 개발자가 되는 것입니다.</p>
+
+<button onclick="changeText()">게임 시작</button>
+
+<script>
+function changeText(){
+    document.getElementById("text").innerHTML =
+    "🎉 재윤의 게임 홈페이지에 오신 것을 환영합니다!";
+}
+</script>
+
+</body>
+</html>
